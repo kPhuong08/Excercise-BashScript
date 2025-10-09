@@ -1,8 +1,5 @@
 #!/bin/bash
 
-# OpenCart One-Click Setup Script for Ubuntu 22.04
-# Tự động cài đặt TẤT CẢ - Chỉ cần chạy 1 lần!
-
 set -e
 
 RED='\033[0;31m'
